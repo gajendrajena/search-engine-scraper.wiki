@@ -1,5 +1,3 @@
-Welcome to the search-engine-scraper wiki!
-
 # Search Engine Scraper
 A google scraper to search in google
 
